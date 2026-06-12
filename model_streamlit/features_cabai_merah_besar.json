@@ -1,0 +1,1 @@
+["trend_today", "seasonal_today", "resid_today", "day_of_week", "is_weekend", "lag_1", "lag_3", "lag_7", "rolling_mean_7", "rolling_std_7", "rolling_max_7", "rolling_mean_14", "rolling_std_14", "rolling_max_14"]
